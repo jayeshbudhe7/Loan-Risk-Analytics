@@ -1,0 +1,501 @@
+Customer_ID,Customer_Name,Age,Annual_Income,Employment_Status,Credit_Score,Loan_Amount,Loan_Term_Months,Loan_Purpose,Debt_to_Income_Ratio,Previous_Late_Payments,Default
+CUST0001,Allison Hill,61,47184,Salaried,581,538575,24,Car,0.57,0,0
+CUST0002,Noah Rhodes,26,172794,Unemployed,332,87489,12,Car,0.21,0,0
+CUST0003,Angie Henderson,62,201848,Unemployed,525,967059,60,Education,0.62,0,0
+CUST0004,Daniel Wagner,65,128785,Business Owner,584,351064,24,Debt Consolidation,0.29,0,0
+CUST0005,Cristian Santos,43,176263,Business Owner,344,988483,60,Home,0.73,0,0
+CUST0006,Connie Lawrence,61,180141,Business Owner,496,170867,12,Medical,0.21,0,1
+CUST0007,Abigail Shaffer,35,44476,Unemployed,584,975870,84,Debt Consolidation,0.31,0,1
+CUST0008,Gina Moore,38,201977,Salaried,475,1145172,84,Car,0.16,0,0
+CUST0009,Gabrielle Davis,61,198397,Self-employed,632,142310,24,Debt Consolidation,0.07,0,0
+CUST0010,Ryan Munoz,34,166682,Business Owner,517,1399554,48,Business,0.67,0,1
+CUST0011,Monica Herrera,29,82651,Business Owner,738,1248757,48,Education,0.2,3,0
+CUST0012,Jamie Arnold,26,216123,Salaried,412,345531,84,Car,0.6,0,1
+CUST0013,Lisa Hensley,45,174208,Unemployed,841,552253,60,Debt Consolidation,0.71,0,1
+CUST0014,Michele Williams,55,214838,Business Owner,648,258941,36,Business,0.16,0,0
+CUST0015,Dylan Miller,37,149225,Self-employed,819,248159,120,Medical,0.26,0,0
+CUST0016,Brian Ramirez,30,116019,Self-employed,843,26199,60,Education,0.39,0,0
+CUST0017,Holly Wood,40,80770,Salaried,546,1214833,12,Home,0.56,1,0
+CUST0018,Derek Zuniga,55,218758,Self-employed,431,1408597,48,Personal,0.17,0,0
+CUST0019,Lisa Jackson,34,159373,Self-employed,619,861747,84,Medical,0.31,1,0
+CUST0020,Carla Gray,36,76903,Salaried,646,69112,60,Personal,0.21,0,0
+CUST0021,Margaret Hawkins DDS,61,33433,Self-employed,369,90877,120,Education,0.1,0,0
+CUST0022,Patty Perez,34,159356,Self-employed,784,534602,120,Business,0.62,0,1
+CUST0023,Ethan Adams,48,110876,Unemployed,720,1004421,120,Medical,0.09,0,0
+CUST0024,Tommy Walter,24,123544,Business Owner,411,546470,24,Car,0.43,0,1
+CUST0025,Matthew Foster,50,83485,Salaried,753,1179115,12,Home,0.51,0,1
+CUST0026,Judy Baker,26,215542,Self-employed,470,877312,48,Business,0.2,0,1
+CUST0027,Justin Baker,45,18565,Unemployed,571,979221,36,Business,0.54,1,1
+CUST0028,Stephanie Ross,63,206326,Unemployed,458,423244,36,Car,0.73,0,1
+CUST0029,Zachary Hicks,41,32985,Salaried,788,1079553,120,Personal,0.16,2,1
+CUST0030,Anthony Rodriguez,32,35962,Salaried,540,871778,12,Personal,0.22,0,0
+CUST0031,Rebecca Henderson,47,190326,Business Owner,567,453362,84,Medical,0.27,0,1
+CUST0032,James Ferrell,62,96642,Unemployed,623,177133,12,Business,0.48,0,1
+CUST0033,Tricia Valencia,55,73877,Business Owner,435,756924,12,Car,0.31,0,0
+CUST0034,Nathan Maldonado,40,178347,Salaried,606,1416226,12,Car,0.24,1,0
+CUST0035,Debra Davidson,30,89394,Business Owner,515,744072,24,Medical,0.49,0,1
+CUST0036,Jeffrey Chavez,24,42195,Unemployed,583,117456,12,Education,0.59,0,1
+CUST0037,Sherri Baker,49,162619,Unemployed,309,259616,12,Medical,0.68,0,0
+CUST0038,Cassandra Gaines,58,162841,Self-employed,740,292272,12,Education,0.31,2,0
+CUST0039,Elizabeth Fowler,23,111797,Self-employed,555,1423660,12,Education,0.6,1,1
+CUST0040,Brittany Farmer,60,214471,Self-employed,542,365790,120,Debt Consolidation,0.17,0,1
+CUST0041,Paula Moreno,42,125928,Self-employed,573,358862,120,Medical,0.13,1,0
+CUST0042,Fred Smith,35,70316,Unemployed,658,665031,120,Debt Consolidation,0.66,0,0
+CUST0043,Sherry Decker,46,104051,Business Owner,371,610367,36,Medical,0.41,0,0
+CUST0044,Anthony Humphrey,42,25235,Salaried,567,399483,60,Education,0.08,0,1
+CUST0045,Angelica Tucker,41,132398,Salaried,694,1234192,24,Education,0.08,0,0
+CUST0046,Philip Cannon,55,198055,Self-employed,672,929496,12,Medical,0.69,0,0
+CUST0047,John Pierce,28,206679,Business Owner,819,673616,84,Business,0.28,0,0
+CUST0048,Shane Henderson,33,128217,Unemployed,478,1315828,60,Education,0.33,1,1
+CUST0049,Joshua Blair,34,130692,Business Owner,776,951492,48,Medical,0.2,0,0
+CUST0050,Eric Carney,31,190713,Salaried,590,1105981,84,Medical,0.48,0,0
+CUST0051,Jessica Holmes,36,194369,Business Owner,530,442605,24,Home,0.08,3,0
+CUST0052,Danny Morgan,25,137384,Unemployed,499,1485360,48,Business,0.33,0,0
+CUST0053,Crystal Robinson,27,129449,Self-employed,480,1484432,60,Business,0.09,0,0
+CUST0054,Mark Perez,50,52954,Unemployed,843,1197151,60,Education,0.72,1,1
+CUST0055,Shannon Jones,53,129867,Unemployed,462,1020464,48,Education,0.58,1,1
+CUST0056,Michael Lewis,54,145034,Self-employed,581,947479,12,Medical,0.25,0,0
+CUST0057,Timothy Duncan,55,39122,Self-employed,454,509990,48,Medical,0.16,0,1
+CUST0058,Richard Aguirre,42,160242,Unemployed,725,155580,24,Debt Consolidation,0.34,2,0
+CUST0059,Brent Jordan,65,23120,Unemployed,788,37364,36,Education,0.58,1,0
+CUST0060,John Daniel,47,159091,Self-employed,799,485160,36,Business,0.39,0,0
+CUST0061,Victoria Garcia,46,207839,Self-employed,778,292654,60,Personal,0.07,0,0
+CUST0062,Gerald Hensley,22,40006,Unemployed,438,993251,24,Home,0.23,0,1
+CUST0063,Connor West,42,217551,Unemployed,584,909085,36,Debt Consolidation,0.11,0,0
+CUST0064,Donald Wright,43,76778,Salaried,341,90074,24,Car,0.64,0,1
+CUST0065,Jessica Callahan,51,193494,Salaried,523,1000246,84,Education,0.59,0,0
+CUST0066,Amber Kidd,28,60930,Business Owner,410,1238589,12,Education,0.45,2,1
+CUST0067,Tracy House,33,37922,Self-employed,404,1487119,120,Education,0.65,0,1
+CUST0068,Carol Tucker,57,28766,Business Owner,845,923373,84,Education,0.1,0,1
+CUST0069,James Brown,47,146503,Salaried,743,784563,84,Debt Consolidation,0.37,0,0
+CUST0070,William Baker,54,188513,Business Owner,795,999910,48,Debt Consolidation,0.56,0,0
+CUST0071,Jordan Henderson,26,91119,Unemployed,549,999564,60,Personal,0.52,0,1
+CUST0072,Whitney Peters,41,65668,Unemployed,517,769121,120,Education,0.29,1,1
+CUST0073,Brittney Phillips,38,163697,Salaried,829,425674,12,Car,0.55,0,0
+CUST0074,Lauren Daniels,65,142804,Unemployed,758,61161,12,Education,0.21,0,0
+CUST0075,Amy Silva,58,114736,Unemployed,843,745911,48,Medical,0.44,0,0
+CUST0076,Sarah Moore,40,83903,Self-employed,423,428878,36,Home,0.57,2,1
+CUST0077,Angela Lopez,33,74723,Unemployed,583,1261453,120,Personal,0.47,3,0
+CUST0078,Megan Young,39,77633,Business Owner,483,658901,12,Medical,0.42,0,0
+CUST0079,Steve Sanchez,56,94581,Self-employed,802,240141,120,Home,0.45,0,0
+CUST0080,Lisa Barnes,32,31468,Business Owner,789,264258,120,Home,0.33,0,0
+CUST0081,Kelly Donovan,24,57774,Self-employed,611,203637,24,Home,0.44,0,0
+CUST0082,Mike Allen,60,77162,Unemployed,761,953453,36,Debt Consolidation,0.46,0,0
+CUST0083,Michael Evans,24,177811,Salaried,512,1336800,24,Education,0.51,0,1
+CUST0084,Paul Jones,25,59034,Salaried,718,969774,84,Personal,0.38,0,0
+CUST0085,Zachary Ferrell,39,202283,Unemployed,372,1466550,24,Education,0.6,0,1
+CUST0086,Daniel Baker,33,129447,Salaried,530,1383188,24,Education,0.63,0,1
+CUST0087,Shirley Suarez,40,173987,Business Owner,749,285788,48,Medical,0.26,0,0
+CUST0088,Christopher Bass,55,147445,Unemployed,382,1279173,12,Business,0.56,0,1
+CUST0089,Lisa Archer,35,194763,Salaried,575,1233477,12,Debt Consolidation,0.58,0,0
+CUST0090,Aimee Montoya,38,65576,Unemployed,803,216349,48,Education,0.34,0,1
+CUST0091,Matthew Mcmillan,31,104456,Unemployed,807,629436,84,Business,0.62,0,0
+CUST0092,Brian Rodriguez,41,84164,Business Owner,418,872616,120,Personal,0.63,0,0
+CUST0093,Denise Jacobs,50,126330,Salaried,492,1112246,36,Personal,0.58,0,0
+CUST0094,Christina Walters,34,88007,Self-employed,594,943796,84,Business,0.13,3,0
+CUST0095,John Whitehead,36,204065,Self-employed,618,1180193,12,Personal,0.34,0,0
+CUST0096,Anna Henderson,28,138965,Salaried,457,1070169,84,Education,0.41,0,0
+CUST0097,Aaron Wise,51,81892,Unemployed,448,829438,24,Personal,0.41,1,0
+CUST0098,Deborah Figueroa,38,126774,Business Owner,819,585301,120,Home,0.25,0,0
+CUST0099,Jessica Smith,63,146356,Self-employed,757,1154485,48,Education,0.28,1,0
+CUST0100,Stephen Mckee,41,67454,Self-employed,692,514815,120,Debt Consolidation,0.34,0,0
+CUST0101,Sandra Aguilar,45,119208,Self-employed,807,102635,24,Personal,0.73,0,1
+CUST0102,Cameron Parker,49,44138,Unemployed,315,327315,48,Debt Consolidation,0.51,0,1
+CUST0103,Rebecca Valencia,37,106751,Unemployed,382,714051,120,Medical,0.65,0,1
+CUST0104,Christine Wright,52,159824,Salaried,370,517348,84,Medical,0.69,3,1
+CUST0105,Richard Henson,48,43806,Salaried,754,373892,84,Education,0.68,0,0
+CUST0106,Marc Moore,39,111969,Business Owner,741,330281,24,Personal,0.34,0,0
+CUST0107,Sharon Cherry,32,38701,Unemployed,546,1068683,60,Car,0.21,0,1
+CUST0108,Sierra Johnson,63,20463,Unemployed,594,1446053,60,Car,0.1,2,0
+CUST0109,Evelyn Galvan,40,185493,Unemployed,556,983054,120,Education,0.19,0,1
+CUST0110,Sharon Cochran,36,117972,Business Owner,602,1491494,36,Home,0.73,0,1
+CUST0111,Richard Rodriguez,57,197778,Salaried,808,625192,120,Debt Consolidation,0.21,1,1
+CUST0112,Shannon Walker,33,180762,Business Owner,440,1342531,12,Medical,0.5,0,1
+CUST0113,Julia Torres,58,113646,Self-employed,392,643891,36,Medical,0.34,0,0
+CUST0114,Crystal Johnson,44,157159,Business Owner,468,563905,120,Business,0.73,0,0
+CUST0115,Garrett Lin,28,140770,Salaried,444,498148,120,Medical,0.56,3,0
+CUST0116,Diana May,56,113885,Salaried,704,54189,36,Personal,0.14,0,0
+CUST0117,William Herrera,37,171238,Unemployed,680,252218,84,Car,0.38,0,0
+CUST0118,Ashley Waller,41,177929,Self-employed,364,1357538,120,Business,0.69,0,1
+CUST0119,Victor Baker,29,29887,Salaried,611,1058108,12,Home,0.21,0,0
+CUST0120,Jeffrey Chandler,44,193763,Unemployed,458,895075,84,Home,0.63,0,0
+CUST0121,Larry Dixon,38,26576,Business Owner,522,954841,48,Car,0.65,0,0
+CUST0122,Kenneth Scott,55,187037,Business Owner,362,859959,36,Car,0.73,2,0
+CUST0123,April Frost,26,191740,Self-employed,321,131070,120,Education,0.22,0,0
+CUST0124,Michelle Harmon,25,218581,Self-employed,521,513633,36,Debt Consolidation,0.15,2,1
+CUST0125,Helen Jones,30,52076,Business Owner,478,255532,84,Debt Consolidation,0.07,0,0
+CUST0126,Erin Edwards,36,172364,Business Owner,316,390420,36,Home,0.14,0,1
+CUST0127,Michelle Evans,25,142845,Unemployed,670,1101338,60,Home,0.37,0,0
+CUST0128,Jason Powell,63,154695,Business Owner,769,1374183,12,Home,0.75,1,1
+CUST0129,Cameron Fisher,27,146521,Unemployed,375,194429,36,Personal,0.15,0,0
+CUST0130,Megan Orr,58,161748,Business Owner,690,1277821,60,Education,0.37,0,0
+CUST0131,Elizabeth Kelley,65,47992,Self-employed,740,971979,24,Business,0.29,0,0
+CUST0132,Dustin Jordan,27,99932,Unemployed,620,1419832,36,Education,0.72,0,1
+CUST0133,Mary Marshall,26,40377,Salaried,742,227510,84,Medical,0.31,0,0
+CUST0134,Daniel Kennedy,56,165241,Business Owner,425,886528,36,Debt Consolidation,0.52,1,0
+CUST0135,Rebecca Jackson,24,93400,Business Owner,660,242266,60,Personal,0.2,0,0
+CUST0136,Jose Schultz,27,109780,Business Owner,417,609199,60,Car,0.62,1,0
+CUST0137,Robert Potter,60,178844,Salaried,573,85719,24,Education,0.54,0,1
+CUST0138,Courtney Gonzalez,21,65554,Self-employed,710,170931,24,Medical,0.49,0,0
+CUST0139,David Alvarez,34,116617,Unemployed,764,739910,24,Education,0.27,0,0
+CUST0140,Angel Perry,59,40270,Salaried,459,355112,120,Personal,0.08,0,0
+CUST0141,Cheyenne Horton,48,145313,Unemployed,724,597872,24,Debt Consolidation,0.41,0,1
+CUST0142,David Douglas Jr.,64,195861,Unemployed,839,1424078,36,Home,0.2,3,1
+CUST0143,Patricia Rodriguez,34,97015,Self-employed,440,560863,36,Education,0.13,0,0
+CUST0144,Christopher Rubio,29,117669,Self-employed,812,1196728,120,Medical,0.61,0,0
+CUST0145,Amber Wright,23,132352,Salaried,770,188289,120,Education,0.45,0,0
+CUST0146,Joyce Solis,47,93894,Salaried,714,68739,36,Car,0.61,0,0
+CUST0147,Victoria Larson,44,41102,Unemployed,408,535271,48,Personal,0.33,0,0
+CUST0148,Stephanie Salazar,42,76083,Business Owner,472,185179,60,Medical,0.13,0,0
+CUST0149,Kathy Rivas,43,110038,Self-employed,541,240596,24,Education,0.19,0,0
+CUST0150,Stephanie Manning,62,37753,Self-employed,805,997980,120,Personal,0.58,0,0
+CUST0151,David Wright,57,186556,Business Owner,623,341580,48,Home,0.38,0,0
+CUST0152,Pamela Boyd,58,32725,Business Owner,819,180589,36,Business,0.37,0,0
+CUST0153,Denise Jones,25,186995,Salaried,819,831318,48,Personal,0.44,1,0
+CUST0154,Devon Flores,49,167856,Self-employed,629,1293789,48,Personal,0.16,0,0
+CUST0155,Brenda Hall,42,205253,Salaried,816,1380026,24,Home,0.22,0,0
+CUST0156,Michelle Brown,54,177856,Self-employed,672,806927,36,Business,0.34,0,0
+CUST0157,Joshua Perry,61,187687,Business Owner,367,716411,12,Personal,0.52,0,0
+CUST0158,Jason Stein,63,175994,Self-employed,641,195922,60,Medical,0.15,0,0
+CUST0159,Melissa Gates,65,191574,Unemployed,432,1272891,84,Home,0.27,0,0
+CUST0160,Jamie Smith,29,193666,Salaried,733,1091377,36,Home,0.3,0,0
+CUST0161,Paul Castaneda,52,68333,Self-employed,440,349943,12,Education,0.64,0,0
+CUST0162,Jennifer Adkins,54,27895,Business Owner,434,1277516,48,Car,0.16,1,0
+CUST0163,Lindsey Walker,31,207053,Unemployed,344,886632,36,Medical,0.55,2,1
+CUST0164,Jeffrey Johnson,49,79342,Self-employed,616,1008597,120,Car,0.31,2,0
+CUST0165,Michael Powell,50,219703,Business Owner,691,1079671,60,Business,0.73,1,0
+CUST0166,John Anderson,29,83536,Salaried,792,803488,60,Home,0.55,0,1
+CUST0167,Alyssa Long,26,218046,Self-employed,579,967290,60,Car,0.63,0,0
+CUST0168,Alyssa Day,49,109641,Salaried,724,136687,48,Personal,0.31,0,0
+CUST0169,Joel Williams,35,25389,Business Owner,401,1388066,36,Debt Consolidation,0.15,0,0
+CUST0170,Daniel Murphy,51,200471,Self-employed,780,965785,60,Home,0.68,0,1
+CUST0171,Jamie Walton,30,161865,Unemployed,413,629192,24,Education,0.14,0,0
+CUST0172,Darlene Miller,60,137829,Salaried,413,1073217,60,Personal,0.06,0,1
+CUST0173,Joshua Cooke,30,94355,Unemployed,301,1314349,36,Car,0.45,0,0
+CUST0174,Matthew Harrington,54,112530,Salaried,838,1166022,60,Debt Consolidation,0.74,0,0
+CUST0175,Nicole Herring,51,29412,Unemployed,682,556943,84,Home,0.3,0,1
+CUST0176,Alex Hernandez,63,182693,Salaried,640,304780,12,Education,0.43,1,1
+CUST0177,Michael Elliott,64,139798,Unemployed,486,307806,12,Medical,0.59,0,1
+CUST0178,Michael Wang,23,70289,Salaried,623,675276,60,Business,0.74,0,1
+CUST0179,Lawrence Adkins,62,68096,Business Owner,665,125252,120,Medical,0.28,0,0
+CUST0180,Robert Oconnell,46,212853,Unemployed,695,736011,24,Business,0.53,0,0
+CUST0181,Alexander Collins,38,39656,Unemployed,380,928048,60,Debt Consolidation,0.18,0,1
+CUST0182,Tina Sanders,41,191256,Business Owner,613,960153,60,Medical,0.35,0,0
+CUST0183,Angela Vaughn,23,208530,Business Owner,745,600784,84,Debt Consolidation,0.71,0,0
+CUST0184,Ashley Barton,44,152502,Self-employed,331,324430,120,Personal,0.52,0,1
+CUST0185,Lindsay Martinez,36,187125,Business Owner,670,827903,60,Home,0.47,0,0
+CUST0186,Dr. Hannah Patterson,44,134376,Salaried,440,1135357,36,Business,0.27,0,0
+CUST0187,Jonathan Peterson,22,210852,Self-employed,811,1110790,48,Personal,0.13,1,0
+CUST0188,Samantha Garcia,34,178399,Business Owner,802,444804,12,Car,0.65,0,0
+CUST0189,Madison Poole,49,41013,Business Owner,655,161187,60,Personal,0.25,0,0
+CUST0190,Jessica Gross,65,185169,Self-employed,670,1091938,24,Home,0.74,1,1
+CUST0191,Debra Morton,52,24890,Business Owner,677,1005221,120,Personal,0.14,1,1
+CUST0192,Karen Graham,46,205939,Unemployed,838,886499,120,Business,0.63,0,0
+CUST0193,Debra Christian,62,37441,Unemployed,777,1451291,60,Education,0.14,1,1
+CUST0194,Angelica Keith,58,65700,Self-employed,743,1079581,120,Home,0.63,0,1
+CUST0195,John Bishop,31,102583,Self-employed,654,1113207,36,Debt Consolidation,0.11,0,0
+CUST0196,Allen Rosales,38,50812,Business Owner,846,220933,60,Medical,0.17,2,1
+CUST0197,Daniel Salinas,63,181703,Business Owner,342,84503,12,Home,0.71,1,1
+CUST0198,Spencer Haynes,34,219053,Unemployed,331,1069461,84,Personal,0.25,2,1
+CUST0199,Adam Vaughan,64,124454,Business Owner,764,178035,84,Home,0.16,0,0
+CUST0200,Nathan Freeman,42,177032,Self-employed,620,694655,84,Debt Consolidation,0.29,0,0
+CUST0201,Melissa Brewer,53,165233,Salaried,626,531961,48,Home,0.24,0,0
+CUST0202,Ricky Davis II,39,118702,Unemployed,554,359914,120,Education,0.7,1,1
+CUST0203,Elizabeth Perkins,31,148617,Unemployed,810,672056,48,Home,0.11,0,0
+CUST0204,Joseph Coleman,36,74398,Business Owner,349,130990,36,Business,0.47,1,1
+CUST0205,Erin Warner,39,158690,Salaried,410,928721,24,Education,0.56,1,1
+CUST0206,David Martinez,46,31410,Self-employed,671,1185192,36,Home,0.32,0,0
+CUST0207,Bryan Herrera,60,196362,Salaried,431,227755,48,Education,0.61,0,0
+CUST0208,Cathy Robinson,30,70181,Unemployed,812,109420,12,Home,0.15,0,0
+CUST0209,Dr. William Warren,50,57043,Self-employed,635,1310697,36,Car,0.33,0,0
+CUST0210,Brian Lee,58,106178,Unemployed,606,1020921,120,Home,0.31,0,0
+CUST0211,Christopher Smith,58,98655,Salaried,785,581857,84,Debt Consolidation,0.73,0,1
+CUST0212,Denise Mccann,24,170967,Unemployed,474,1124394,84,Medical,0.48,1,1
+CUST0213,Melissa Martinez,64,81490,Salaried,412,425103,12,Business,0.27,0,0
+CUST0214,Katherine Salas,47,149548,Unemployed,363,314579,60,Car,0.44,3,1
+CUST0215,Julie Alexander,45,100248,Self-employed,770,1143048,36,Personal,0.3,1,0
+CUST0216,Anthony Everett,62,199747,Business Owner,795,428207,24,Education,0.44,0,0
+CUST0217,Rodney Morales,40,93760,Self-employed,800,689882,48,Education,0.44,2,0
+CUST0218,Mark Brown,39,49948,Unemployed,704,748799,120,Debt Consolidation,0.15,0,0
+CUST0219,Justin Torres,26,108797,Unemployed,562,1029702,24,Car,0.63,0,1
+CUST0220,Bailey Duran DDS,38,53985,Salaried,545,533471,12,Medical,0.68,0,1
+CUST0221,Courtney Mills,27,126344,Business Owner,783,235857,84,Debt Consolidation,0.15,2,0
+CUST0222,Jeremy Dalton,31,124668,Unemployed,788,1389278,24,Debt Consolidation,0.72,0,0
+CUST0223,Elizabeth Oliver DDS,26,188996,Self-employed,847,103220,24,Business,0.67,0,0
+CUST0224,Theresa Clark,46,147861,Self-employed,596,103572,12,Education,0.45,0,0
+CUST0225,Matthew Moore,39,137104,Unemployed,437,1082410,48,Education,0.18,0,1
+CUST0226,Benjamin Smith,50,187944,Business Owner,490,54536,84,Education,0.6,0,0
+CUST0227,Kirk Carter,32,178158,Unemployed,737,1105621,36,Home,0.33,0,0
+CUST0228,Michael Warner,51,102830,Self-employed,306,571906,48,Car,0.36,0,0
+CUST0229,Michael Bradshaw,58,207499,Salaried,567,1395873,36,Medical,0.22,0,0
+CUST0230,Lori Guerrero,31,124277,Business Owner,420,1364474,36,Education,0.48,0,1
+CUST0231,Jessica Stephens,30,137269,Business Owner,725,1497076,60,Business,0.58,1,0
+CUST0232,Susan Serrano,36,196347,Salaried,838,961898,60,Medical,0.3,2,1
+CUST0233,Christopher Parker,56,150510,Self-employed,849,339263,24,Education,0.65,0,0
+CUST0234,Laura Roberts,58,146143,Salaried,822,959244,120,Home,0.37,0,0
+CUST0235,Michael Lyons,24,164485,Unemployed,615,70655,48,Education,0.62,1,1
+CUST0236,Kathryn Snyder,23,129069,Business Owner,365,1159902,12,Home,0.74,0,1
+CUST0237,Andrew Reynolds,32,219581,Self-employed,730,810301,48,Business,0.66,2,1
+CUST0238,David Davis,64,191484,Self-employed,656,273791,24,Personal,0.33,0,0
+CUST0239,Sara Johnston,21,216227,Salaried,605,995989,84,Medical,0.43,0,0
+CUST0240,Yvonne Chambers,36,138750,Business Owner,458,603079,24,Medical,0.59,0,0
+CUST0241,Andrew Avila,60,218816,Salaried,546,457184,12,Home,0.47,0,0
+CUST0242,Matthew Moon,24,82155,Salaried,711,945571,24,Personal,0.2,1,1
+CUST0243,Kevin Walters,53,93828,Self-employed,626,1236052,60,Debt Consolidation,0.52,0,1
+CUST0244,Brandon Bailey MD,30,191070,Self-employed,723,655196,36,Home,0.44,0,0
+CUST0245,Shannon Rivera,32,182100,Unemployed,807,123323,36,Medical,0.52,1,1
+CUST0246,Donna Landry,47,125022,Self-employed,607,814494,24,Debt Consolidation,0.43,0,0
+CUST0247,Krista Gibson,30,139379,Salaried,722,898480,60,Personal,0.14,0,0
+CUST0248,Frank Cordova,62,38727,Unemployed,679,218911,60,Medical,0.63,0,1
+CUST0249,Jose Travis,59,176052,Salaried,374,419607,120,Debt Consolidation,0.46,0,1
+CUST0250,Kimberly Gutierrez,34,105284,Business Owner,315,469193,24,Medical,0.13,3,1
+CUST0251,Isaiah Avila,36,200354,Self-employed,706,526913,60,Education,0.59,0,0
+CUST0252,Olivia Harris,43,98851,Business Owner,668,1100454,48,Business,0.12,3,0
+CUST0253,Tanya Kim,41,71248,Business Owner,620,893074,12,Personal,0.65,1,1
+CUST0254,Barbara Dudley,56,171100,Unemployed,602,344629,24,Education,0.21,0,0
+CUST0255,Cynthia Moore,56,189601,Business Owner,563,1049712,84,Medical,0.57,0,0
+CUST0256,Kristen Davis,43,62371,Self-employed,800,410976,60,Medical,0.72,0,0
+CUST0257,Susan Murray MD,25,193168,Salaried,306,889849,24,Debt Consolidation,0.49,0,1
+CUST0258,Kathleen Moran,34,150574,Unemployed,682,151773,60,Medical,0.52,0,0
+CUST0259,Denise Davenport,52,22123,Salaried,844,1181880,48,Home,0.06,1,0
+CUST0260,Mrs. Kristen Reyes,39,22493,Unemployed,483,249429,12,Personal,0.15,0,1
+CUST0261,Katie Suarez,43,88077,Unemployed,380,807345,48,Business,0.45,3,1
+CUST0262,Desiree Tyler,64,39133,Salaried,395,874930,48,Business,0.44,0,1
+CUST0263,Timothy Romero,31,39675,Unemployed,744,1377468,120,Education,0.45,1,1
+CUST0264,Diane Evans,54,29154,Self-employed,516,1476832,60,Business,0.24,2,1
+CUST0265,Yvonne Burns,38,160352,Salaried,483,684522,12,Car,0.46,1,1
+CUST0266,Joshua Reed,46,38168,Business Owner,466,1207706,24,Personal,0.63,0,0
+CUST0267,Kimberly Gibson,42,118622,Self-employed,380,1075238,84,Education,0.09,0,0
+CUST0268,Colin Terry,42,176641,Unemployed,634,87129,84,Education,0.6,0,1
+CUST0269,Cynthia Rowe,56,116415,Unemployed,490,1450423,60,Medical,0.32,1,1
+CUST0270,Patrick Thornton,36,204937,Salaried,384,586978,24,Business,0.55,0,0
+CUST0271,Jasmin Alvarado,41,112555,Salaried,393,35895,36,Business,0.3,0,1
+CUST0272,Veronica Simpson,32,130978,Unemployed,824,880730,12,Home,0.11,0,0
+CUST0273,Jonathan Lawrence,41,118987,Salaried,598,892822,48,Debt Consolidation,0.11,2,0
+CUST0274,Shelly Alexander,36,167935,Self-employed,689,380470,24,Education,0.26,0,0
+CUST0275,Joyce Bowen,48,90341,Unemployed,606,1040506,120,Home,0.3,2,0
+CUST0276,Matthew Moore,52,173662,Self-employed,768,249337,24,Education,0.05,0,0
+CUST0277,Wayne Morgan,45,104387,Unemployed,642,928067,120,Debt Consolidation,0.65,3,1
+CUST0278,Marie Christian,41,176128,Self-employed,790,683890,24,Business,0.73,0,0
+CUST0279,Shannon James,52,168963,Self-employed,633,813645,36,Debt Consolidation,0.6,0,0
+CUST0280,Nathan Malone,33,173248,Self-employed,327,993091,84,Car,0.36,0,0
+CUST0281,Amanda Jones,47,194417,Unemployed,442,1353201,36,Car,0.23,0,1
+CUST0282,Tammie Bright,45,37389,Unemployed,790,1246054,48,Personal,0.4,2,0
+CUST0283,Jessica Garcia,55,27637,Business Owner,849,1270330,84,Home,0.13,0,0
+CUST0284,Shelia Wallace,31,187607,Salaried,709,720408,120,Business,0.12,0,0
+CUST0285,Stephanie Williams,54,164274,Self-employed,756,809585,48,Business,0.59,0,0
+CUST0286,Elaine Brooks,43,24438,Unemployed,407,644566,48,Home,0.13,2,1
+CUST0287,Joseph Knight,40,107932,Unemployed,511,1117857,48,Education,0.38,0,0
+CUST0288,Carolyn Miller,41,35609,Business Owner,345,266351,12,Debt Consolidation,0.29,0,0
+CUST0289,Lisa Allen,36,153264,Self-employed,463,719135,60,Business,0.72,0,1
+CUST0290,Briana Murray,32,66860,Unemployed,705,86220,84,Personal,0.67,0,1
+CUST0291,David Smith,21,202742,Self-employed,510,608731,120,Medical,0.62,0,1
+CUST0292,Stephanie Byrd,55,67010,Business Owner,633,438294,48,Home,0.23,1,0
+CUST0293,Jeremy Reed,61,100157,Unemployed,701,1256038,12,Education,0.3,0,1
+CUST0294,Margaret Coleman,64,203070,Business Owner,386,1434517,24,Education,0.13,0,1
+CUST0295,Ryan Gonzalez,65,55056,Unemployed,728,1275795,24,Personal,0.32,0,0
+CUST0296,John Young,65,187151,Self-employed,470,1051853,36,Car,0.18,1,0
+CUST0297,Laura Haney,43,20512,Unemployed,439,434214,120,Business,0.72,0,1
+CUST0298,William Barrett,64,146902,Unemployed,754,1049877,24,Home,0.45,1,1
+CUST0299,Keith Jennings,23,90051,Self-employed,850,630385,24,Debt Consolidation,0.37,1,0
+CUST0300,Amber Obrien,56,151904,Salaried,416,586803,120,Personal,0.63,0,0
+CUST0301,Tanner Mitchell DDS,23,217230,Unemployed,523,916614,12,Medical,0.63,1,1
+CUST0302,Heather Fields,23,135894,Business Owner,656,207416,48,Debt Consolidation,0.75,1,1
+CUST0303,Megan Le,58,198652,Business Owner,738,373088,60,Car,0.6,1,0
+CUST0304,Sara Fuller,57,109964,Business Owner,472,703750,84,Education,0.25,0,0
+CUST0305,Maria Parker,64,42962,Self-employed,721,149331,36,Debt Consolidation,0.51,0,1
+CUST0306,Kevin Oconnor,30,204487,Business Owner,553,1443166,48,Business,0.15,0,0
+CUST0307,Edward Burgess,45,136486,Salaried,395,869839,60,Medical,0.24,2,1
+CUST0308,Carlos Ryan,52,103796,Salaried,395,986437,84,Medical,0.54,1,1
+CUST0309,Kiara Mcintyre,46,75102,Unemployed,516,1062492,36,Education,0.63,0,1
+CUST0310,Dawn Summers,57,145228,Business Owner,349,121349,12,Medical,0.6,0,1
+CUST0311,Dr. Paul Morgan,31,133680,Unemployed,300,922160,24,Medical,0.69,1,1
+CUST0312,Victor Taylor,38,42468,Business Owner,556,197848,36,Medical,0.68,0,1
+CUST0313,Shannon Ramsey,40,208313,Self-employed,739,1399652,12,Medical,0.12,0,0
+CUST0314,Tracy Ballard,58,77294,Unemployed,309,41908,84,Education,0.62,3,1
+CUST0315,Richard Smith,29,143226,Salaried,534,828355,12,Medical,0.61,0,1
+CUST0316,Jordan Chambers,40,53947,Unemployed,436,1370482,84,Car,0.1,0,1
+CUST0317,Lauren Carson,31,133369,Business Owner,518,1342179,84,Car,0.69,0,1
+CUST0318,Ashley Hall,34,40724,Salaried,443,283279,60,Medical,0.32,2,1
+CUST0319,Stephen Hoffman,29,82955,Business Owner,386,545443,60,Personal,0.47,0,0
+CUST0320,Connie Brown,65,25031,Business Owner,510,1110798,60,Personal,0.18,0,0
+CUST0321,Susan Turner,36,147731,Unemployed,415,530585,48,Medical,0.47,0,0
+CUST0322,Charles Shah,44,100961,Self-employed,696,1216980,48,Education,0.43,0,0
+CUST0323,Johnathan Davis,25,22375,Salaried,314,574842,24,Home,0.7,2,1
+CUST0324,Brandy Chavez,39,182776,Unemployed,733,1496803,48,Home,0.5,0,1
+CUST0325,Natalie Bautista,26,99240,Salaried,823,451136,120,Car,0.43,0,0
+CUST0326,Patrick Moore,62,196534,Salaried,617,1490229,48,Medical,0.72,0,1
+CUST0327,Brett Burns,48,48405,Unemployed,356,673628,84,Medical,0.51,0,1
+CUST0328,Trevor Johnson,29,201893,Salaried,467,1066053,36,Personal,0.41,1,1
+CUST0329,Jeremy Sampson,44,51274,Business Owner,420,86564,36,Debt Consolidation,0.35,0,1
+CUST0330,Ariana Jennings,57,182503,Salaried,808,979618,60,Education,0.09,1,1
+CUST0331,Vanessa Howard,31,84877,Salaried,418,503998,84,Personal,0.05,1,1
+CUST0332,Colton Martinez,23,141670,Business Owner,692,339750,24,Debt Consolidation,0.07,1,0
+CUST0333,Jordan Bates,62,127935,Self-employed,629,545645,48,Medical,0.27,1,0
+CUST0334,Linda Smith,28,149607,Salaried,483,493052,120,Personal,0.74,2,1
+CUST0335,Dana Martinez,50,92005,Business Owner,635,206163,60,Business,0.06,0,0
+CUST0336,Andrea Hubbard,40,211875,Self-employed,775,797325,60,Business,0.75,1,0
+CUST0337,Daniel Kane,55,217355,Self-employed,454,38375,48,Home,0.21,0,0
+CUST0338,Charles Lester,21,105822,Salaried,685,669896,12,Car,0.42,0,0
+CUST0339,Scott Thomas,24,55322,Business Owner,395,117065,24,Debt Consolidation,0.41,0,0
+CUST0340,David Thompson,26,170245,Salaried,817,304998,84,Debt Consolidation,0.33,0,0
+CUST0341,Allison Smith,63,52264,Self-employed,598,572337,120,Education,0.7,0,0
+CUST0342,Cynthia Morris,41,101376,Unemployed,578,514918,12,Car,0.15,1,1
+CUST0343,Anthony Harmon,27,61089,Unemployed,777,683575,48,Home,0.43,2,1
+CUST0344,Nichole Alvarez,40,139463,Business Owner,422,214626,24,Debt Consolidation,0.53,1,1
+CUST0345,Kayla Rodriguez,23,74366,Business Owner,451,216287,84,Car,0.73,0,1
+CUST0346,Theresa Williams,40,86201,Self-employed,331,873071,120,Business,0.44,0,1
+CUST0347,Sharon Boyd,27,54645,Salaried,312,154329,120,Debt Consolidation,0.74,0,0
+CUST0348,Victor Brown,44,197905,Salaried,565,182259,12,Home,0.19,0,0
+CUST0349,James Parks,26,104913,Salaried,343,991776,12,Car,0.7,0,0
+CUST0350,Theodore Jones Jr.,52,25728,Unemployed,736,387402,36,Car,0.69,0,1
+CUST0351,Ana Hill,30,27083,Self-employed,602,1071251,48,Personal,0.39,0,0
+CUST0352,Kimberly Nguyen,47,70286,Self-employed,319,827156,120,Medical,0.3,0,0
+CUST0353,Kerry Chavez DDS,57,149699,Business Owner,697,592144,24,Home,0.27,0,0
+CUST0354,Michael Farrell,38,33359,Unemployed,842,774591,120,Personal,0.75,3,1
+CUST0355,Patricia Le,63,81216,Business Owner,846,142248,120,Car,0.45,3,0
+CUST0356,Jesse Perez,32,64163,Self-employed,625,1488028,36,Personal,0.07,0,0
+CUST0357,Jesse Perry,57,55251,Self-employed,804,1161917,36,Car,0.39,0,0
+CUST0358,Jeffery Ortega,35,23224,Unemployed,300,720696,60,Car,0.61,0,1
+CUST0359,Christian Leblanc,41,33612,Salaried,451,1255208,84,Car,0.59,1,0
+CUST0360,Ronald Davis,25,115934,Unemployed,403,730819,36,Education,0.15,0,0
+CUST0361,Parker Cain,61,145716,Business Owner,478,1203551,84,Personal,0.6,0,1
+CUST0362,Laurie Hoffman,32,117191,Business Owner,601,292068,24,Medical,0.05,0,0
+CUST0363,Bryan Gomez,57,26488,Self-employed,625,1307159,24,Medical,0.45,2,1
+CUST0364,Nicole Parrish,25,80389,Business Owner,627,377085,84,Home,0.63,0,0
+CUST0365,Tracy Burke,42,135081,Salaried,571,464739,24,Medical,0.1,0,1
+CUST0366,Kenneth Lewis,21,30621,Unemployed,748,905076,24,Business,0.4,0,0
+CUST0367,Courtney Rodriguez,27,143695,Self-employed,466,971418,12,Debt Consolidation,0.64,0,1
+CUST0368,Holly Farmer,27,37451,Business Owner,474,812392,24,Medical,0.1,2,0
+CUST0369,Renee Bruce,42,173721,Unemployed,331,929550,84,Car,0.48,0,1
+CUST0370,Sabrina Austin,42,71883,Self-employed,719,1487127,60,Medical,0.7,0,0
+CUST0371,Allison Hickman,40,80271,Salaried,350,848975,60,Personal,0.64,0,1
+CUST0372,Debra White,48,40971,Business Owner,791,443748,12,Home,0.19,0,0
+CUST0373,Ellen Morgan,51,48279,Business Owner,707,1012642,48,Medical,0.24,0,0
+CUST0374,Sergio Knight,44,117993,Business Owner,491,959858,12,Education,0.36,0,0
+CUST0375,Charles Schultz,57,34158,Self-employed,399,204741,84,Education,0.62,0,0
+CUST0376,Paul Lewis,35,163123,Salaried,696,1120934,48,Personal,0.53,2,0
+CUST0377,Glen Wood,36,142849,Business Owner,380,852964,120,Medical,0.07,0,0
+CUST0378,Paula Bradley,57,195611,Self-employed,423,966704,24,Car,0.73,1,1
+CUST0379,Anthony Moore,48,38543,Unemployed,506,1340388,24,Debt Consolidation,0.47,0,1
+CUST0380,Megan Nelson,25,40813,Unemployed,706,1182741,36,Debt Consolidation,0.24,0,0
+CUST0381,Karla Ramos,65,181330,Unemployed,415,894148,24,Car,0.45,0,0
+CUST0382,Paul Wilson,27,45691,Salaried,592,1148304,36,Business,0.23,0,0
+CUST0383,Douglas Gregory,51,27821,Self-employed,582,870097,24,Personal,0.48,0,1
+CUST0384,Mr. Andrew Foster,42,199014,Self-employed,350,1021604,36,Education,0.06,1,1
+CUST0385,Aimee Turner,38,146875,Salaried,533,306826,36,Medical,0.36,1,1
+CUST0386,Chad Scott,47,176591,Salaried,492,951346,24,Debt Consolidation,0.34,0,0
+CUST0387,Adam Burgess,44,32734,Self-employed,367,677472,84,Personal,0.33,1,1
+CUST0388,James Padilla,57,25588,Self-employed,497,445954,120,Home,0.22,0,0
+CUST0389,Sandra Drake,33,89821,Business Owner,775,1084326,48,Medical,0.7,0,1
+CUST0390,Scott Williams,52,173724,Unemployed,481,1020271,60,Personal,0.29,0,0
+CUST0391,Thomas Atkins,65,41695,Business Owner,328,835686,12,Car,0.65,1,1
+CUST0392,Laura Mckinney,35,187706,Self-employed,511,589309,84,Business,0.41,1,0
+CUST0393,Brian Smith,64,20332,Unemployed,435,1382636,24,Personal,0.61,0,1
+CUST0394,Robert Montgomery,40,204840,Business Owner,733,814526,120,Education,0.37,0,0
+CUST0395,Tamara Davis,54,181474,Unemployed,404,40408,60,Medical,0.73,1,1
+CUST0396,Dana Chapman,59,177658,Business Owner,605,1460318,12,Business,0.09,3,0
+CUST0397,Jennifer Collins,38,86458,Business Owner,492,339424,60,Debt Consolidation,0.22,0,0
+CUST0398,Gary Jackson,59,123931,Business Owner,443,78383,84,Business,0.75,0,1
+CUST0399,Ashley Hicks,45,211129,Salaried,494,744673,84,Medical,0.21,0,0
+CUST0400,Hannah Luna,63,111977,Business Owner,474,1404117,60,Car,0.26,0,0
+CUST0401,Robin Young,56,217994,Self-employed,643,1397448,12,Car,0.3,1,0
+CUST0402,Craig Morrison,42,115434,Business Owner,601,997576,120,Home,0.38,1,0
+CUST0403,Mary Thompson,60,36668,Unemployed,499,1074577,12,Debt Consolidation,0.53,0,1
+CUST0404,Kathleen Webster,30,54009,Self-employed,650,883137,60,Business,0.15,1,1
+CUST0405,Joann Glass,26,145816,Business Owner,481,682276,84,Home,0.05,0,0
+CUST0406,Madison Weber,31,169068,Self-employed,801,209636,24,Personal,0.35,0,0
+CUST0407,Lori Hernandez,51,118484,Salaried,338,1144423,24,Medical,0.31,0,1
+CUST0408,Jeremy Turner,54,67958,Salaried,304,1339257,84,Car,0.21,1,1
+CUST0409,Anthony Romero,27,118545,Business Owner,471,161916,120,Home,0.26,0,0
+CUST0410,Jesse Brown,59,155394,Business Owner,744,1465282,24,Education,0.75,0,0
+CUST0411,Angela Lin,31,123746,Salaried,533,495435,84,Car,0.2,0,0
+CUST0412,Lisa Hunter,28,114099,Salaried,684,1367850,36,Debt Consolidation,0.42,0,0
+CUST0413,Julian Conner,63,46341,Salaried,349,1471510,12,Business,0.36,0,1
+CUST0414,Joanna Pacheco,65,58141,Self-employed,309,656486,48,Medical,0.12,0,0
+CUST0415,Erica Alvarez,65,53956,Unemployed,407,1097871,84,Personal,0.13,0,1
+CUST0416,Antonio Garcia,33,177646,Self-employed,569,1122116,24,Education,0.54,0,1
+CUST0417,Gwendolyn Klein,52,72445,Unemployed,638,516793,12,Home,0.52,2,0
+CUST0418,Carrie Wright,63,147526,Self-employed,392,1098123,12,Medical,0.56,2,1
+CUST0419,Jeffrey Mills,50,95600,Business Owner,775,130025,12,Debt Consolidation,0.17,0,0
+CUST0420,Jake Campbell,64,99974,Unemployed,418,224226,120,Debt Consolidation,0.67,0,1
+CUST0421,George Harper,62,62698,Business Owner,666,942953,60,Education,0.66,0,0
+CUST0422,Maria Jones,32,47840,Unemployed,709,982431,36,Debt Consolidation,0.32,1,0
+CUST0423,Michael Mitchell,62,61720,Salaried,435,1484974,84,Home,0.74,1,1
+CUST0424,Mary Escobar,58,144530,Unemployed,485,1307037,48,Debt Consolidation,0.3,0,0
+CUST0425,Felicia Aguilar,29,144636,Unemployed,415,887525,48,Home,0.09,0,1
+CUST0426,Gregory Ponce,64,155577,Self-employed,646,1113630,60,Medical,0.54,0,0
+CUST0427,Jenna Larson,36,144334,Business Owner,694,336750,120,Debt Consolidation,0.44,3,1
+CUST0428,Emily Bennett,62,59137,Unemployed,807,371877,12,Debt Consolidation,0.39,0,0
+CUST0429,Robin Santiago,24,150888,Self-employed,687,870733,120,Car,0.11,0,0
+CUST0430,Nancy Jennings,26,148667,Unemployed,623,273946,48,Medical,0.51,0,1
+CUST0431,Maria Henderson,56,161942,Salaried,393,1292106,60,Medical,0.26,0,1
+CUST0432,Jack White,63,137592,Business Owner,672,138823,120,Car,0.64,0,0
+CUST0433,Travis Tucker,59,142029,Business Owner,763,264124,12,Debt Consolidation,0.51,0,0
+CUST0434,Chad Jones,61,94541,Business Owner,408,121003,24,Business,0.15,0,0
+CUST0435,Ashley Wise,27,84660,Self-employed,492,278222,120,Business,0.2,1,1
+CUST0436,Sophia Johnson,42,46250,Unemployed,347,1353001,120,Medical,0.46,1,1
+CUST0437,Ralph Anderson,63,172485,Self-employed,810,34096,60,Medical,0.08,2,0
+CUST0438,Christopher Guerra,51,151256,Self-employed,477,294236,12,Business,0.51,0,1
+CUST0439,Rhonda Martin,45,127750,Self-employed,580,859393,36,Education,0.37,0,0
+CUST0440,Jason Rhodes,65,214195,Business Owner,621,1185944,84,Car,0.19,0,0
+CUST0441,Jeremy Mitchell,43,194258,Self-employed,482,1081741,60,Medical,0.5,0,0
+CUST0442,Joann Ferguson,56,143926,Unemployed,846,624634,120,Business,0.62,0,1
+CUST0443,Robert Harrison,30,31910,Salaried,504,584894,120,Debt Consolidation,0.16,0,1
+CUST0444,Holly Valentine,24,199035,Business Owner,508,1159920,12,Education,0.62,0,0
+CUST0445,Mrs. Diane Reyes,56,76800,Unemployed,543,1096481,120,Debt Consolidation,0.61,0,1
+CUST0446,Tracy Montoya,45,119595,Unemployed,620,1182889,12,Home,0.57,0,0
+CUST0447,Brenda Wright,49,77126,Business Owner,501,430794,36,Business,0.17,0,1
+CUST0448,Shelly Spencer,32,210696,Salaried,686,110216,48,Education,0.44,0,0
+CUST0449,Ryan Rosales,37,19479,Business Owner,777,349651,12,Car,0.7,0,0
+CUST0450,Phillip Nelson,61,179378,Business Owner,802,1225990,60,Education,0.1,0,0
+CUST0451,Brittany Kim,32,154473,Salaried,817,359224,48,Personal,0.43,0,0
+CUST0452,Courtney Hayes,34,191889,Business Owner,639,781647,36,Car,0.72,0,0
+CUST0453,Alexander Brown,56,215167,Salaried,417,1427865,36,Business,0.22,0,0
+CUST0454,Cynthia Vang,36,28453,Business Owner,690,262762,48,Education,0.43,0,0
+CUST0455,Alfred Galvan,44,152823,Unemployed,798,116963,36,Medical,0.18,0,0
+CUST0456,Marie Moody,31,159026,Salaried,367,467040,84,Medical,0.59,1,1
+CUST0457,Dustin Gallegos,27,71891,Unemployed,373,1463737,24,Home,0.37,0,1
+CUST0458,Brenda Thornton,24,64659,Business Owner,372,1230783,120,Car,0.69,0,1
+CUST0459,Aaron Miller,46,131514,Business Owner,317,841844,84,Home,0.42,0,0
+CUST0460,Ruben Dunn,58,29931,Salaried,666,1079525,12,Education,0.6,0,1
+CUST0461,Kelsey Rodriguez,49,117985,Unemployed,331,1019024,24,Personal,0.2,1,1
+CUST0462,Eric Williams,55,95326,Self-employed,605,1445378,120,Debt Consolidation,0.56,0,0
+CUST0463,Riley Bryant,56,163508,Self-employed,426,112604,12,Personal,0.47,0,0
+CUST0464,Taylor Carlson,40,73064,Business Owner,516,890399,84,Debt Consolidation,0.41,0,1
+CUST0465,Jose Allen,37,68941,Salaried,485,1432142,120,Personal,0.65,1,0
+CUST0466,Jeffrey Mendez,56,138917,Salaried,597,1433626,12,Education,0.12,1,0
+CUST0467,Jason Beck,42,111621,Self-employed,540,234809,36,Personal,0.1,0,0
+CUST0468,William Jones,42,179570,Business Owner,456,1211048,60,Education,0.62,2,1
+CUST0469,Katie Mcneil,41,82533,Self-employed,746,605239,120,Education,0.14,1,0
+CUST0470,Jeanette Harrison,50,134747,Business Owner,612,1046253,60,Home,0.17,0,0
+CUST0471,Veronica King,29,159195,Self-employed,569,1339115,12,Medical,0.1,0,0
+CUST0472,Richard Cooper,22,170539,Unemployed,517,101873,60,Education,0.43,3,1
+CUST0473,Lori Ingram,30,113897,Unemployed,528,1261482,84,Debt Consolidation,0.25,0,1
+CUST0474,Evelyn Williams,46,113385,Salaried,544,1312726,84,Car,0.58,0,1
+CUST0475,Robin Thompson,57,166324,Self-employed,795,777448,12,Car,0.58,0,0
+CUST0476,Julie Dominguez,35,29221,Self-employed,830,782599,48,Business,0.69,1,1
+CUST0477,Robin Brown,62,102953,Salaried,833,1353686,120,Education,0.63,0,0
+CUST0478,Judith Carter,32,116739,Unemployed,674,1257451,84,Debt Consolidation,0.1,0,0
+CUST0479,Curtis Williams,35,153363,Unemployed,661,748585,48,Debt Consolidation,0.39,0,0
+CUST0480,Kaylee Hays,29,133316,Self-employed,535,186665,60,Medical,0.25,0,1
+CUST0481,Dawn Mullins,59,206036,Salaried,535,894507,120,Education,0.55,0,1
+CUST0482,Howard Norman,34,172872,Self-employed,720,72072,24,Home,0.14,0,0
+CUST0483,Evelyn Martinez,53,28273,Self-employed,357,373843,36,Car,0.41,0,0
+CUST0484,Steve Paul,61,22881,Business Owner,387,479229,48,Personal,0.74,1,1
+CUST0485,Jasmine Beltran,47,175506,Self-employed,486,1331969,84,Personal,0.24,1,1
+CUST0486,Jonathan Glass MD,50,174377,Salaried,535,818166,48,Car,0.13,0,0
+CUST0487,Monica Miller,53,197402,Unemployed,453,1294848,12,Car,0.38,0,1
+CUST0488,Samantha Gardner,55,149944,Salaried,395,1036332,84,Car,0.68,0,1
+CUST0489,Bobby Guerrero,64,188192,Unemployed,834,907238,36,Debt Consolidation,0.08,0,0
+CUST0490,Lance Simmons,51,219502,Unemployed,658,1260323,120,Medical,0.69,1,1
+CUST0491,Heather Williams,48,53096,Business Owner,788,512614,120,Home,0.25,1,1
+CUST0492,Heather Bolton,33,19433,Salaried,835,272104,60,Home,0.31,0,0
+CUST0493,William Gould,47,112966,Salaried,458,918536,84,Personal,0.23,1,1
+CUST0494,Mark Cox,44,178400,Business Owner,706,452176,48,Personal,0.6,0,0
+CUST0495,Meghan Cisneros,56,144814,Business Owner,614,1236422,36,Debt Consolidation,0.54,1,0
+CUST0496,Lawrence Harrington,63,49217,Self-employed,757,1491562,24,Home,0.2,0,0
+CUST0497,Austin Osborne,56,178963,Salaried,464,841009,84,Home,0.61,1,1
+CUST0498,James Bradley,59,132131,Salaried,365,576743,24,Education,0.11,0,0
+CUST0499,Meghan Rush,46,178947,Business Owner,358,392570,84,Business,0.36,0,0
+CUST0500,Phillip Berry,54,92974,Self-employed,334,1282273,60,Personal,0.54,0,0
